@@ -2,8 +2,8 @@
 <html><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&display=block" rel="stylesheet">
 <style>
-@page { size: Letter; margin: 0.4in 0.5in 0.35in 0.5in; }
-body { font-family: Lato, sans-serif; font-size: 9pt; color: #000; margin: 0; line-height: 1.17; }
+@page { size: Letter; margin: 0.5in 0.6in 0.5in 0.6in; }
+body { font-family: Lato, sans-serif; font-size: 9.8pt; color: #000; margin: 0; line-height: 1.22; }
 h1 { font-size: 18pt; margin: 0 0 3pt; font-weight: 700; }
 .sub { font-size: 10pt; margin: 0 0 3pt; }
 .contact { font-size: 9.6pt; margin: 0; }
@@ -18,56 +18,78 @@ li { margin: 0 0 1pt; padding-left: 4pt; }
 .skills b { font-weight: 700; }
 .edu { font-weight: 700; margin-top: 5pt; }
 .sk { margin: 0 0 1pt; }
+
+li { break-inside: avoid; } h2 { break-after: avoid; } .co,.role,.job,.meta { break-after: avoid; }
 </style></head><body>
 <h1>Ross Carhart</h1>
-<p class="sub">Senior Data Engineer</p>
+<p class="sub"><b>Senior Data Engineer</b></p>
 <p class="contact">Pittsburgh, PA | rcarhart2@gmail.com | rosscarhart.com</p>
 <h2>Professional Summary</h2>
-<p><b>Databricks Certified Data Engineer Professional</b> with 9+ years in data, building enterprise warehouse pipelines and data models on Databricks, Snowflake, and Azure. Full-stack from ingestion through curated semantic layers in a medallion architecture; advanced SQL, Python, and PySpark; CI/CD in Azure DevOps. Known for clean, documented, testable transformation logic and for mentoring.</p>
+<p><b>Databricks Certified Data Engineer Professional</b> with 9+ years in data, building enterprise warehouse pipelines and data models on Databricks, Snowflake, and Azure. Experienced across the full stack, from ingestion through conformed and curated semantic layers in a medallion architecture. Advanced SQL, Python, and PySpark; CI/CD in Azure DevOps; dimensional modeling and data quality testing. Known for clean, documented, testable transformation logic and for mentoring engineers and analysts.</p>
 <h2>Technical Skills</h2>
-<p class="sk"><b>Platforms:</b> Databricks (Delta Lake, Unity Catalog), Snowflake (Scripting, tasks, zero-copy cloning), Azure (ADLS, Data Factory), SQL Server</p>
-<p class="sk"><b>Languages &amp; engineering:</b> SQL, Python, PySpark, PowerShell; dbt, Azure DevOps, Git/GitHub/GitLab, CI/CD, data quality testing, performance tuning</p>
-<p class="sk"><b>Modeling &amp; BI:</b> dimensional modeling, medallion architecture, semantic models; Power BI (DAX, PBIP/TMDL), Tableau; <b>AI:</b> Claude (Cursor), Copilot agents, MCP</p>
+<p class="sk"><b>Platforms:</b> Databricks (Delta Lake, Unity Catalog), Snowflake (Snowflake Scripting, tasks, zero-copy cloning), Azure (Azure Databricks, ADLS, Azure Data Factory), SQL Server</p>
+<p class="sk"><b>Languages:</b> SQL, Python, PySpark, PowerShell</p>
+<p class="sk"><b>Engineering:</b> dbt, Azure DevOps, Git/GitHub/GitLab, CI/CD, data quality testing, pipeline performance tuning</p>
+<p class="sk"><b>AI tooling:</b> Claude (Cursor), agent configuration, Microsoft Copilot agents over semantic models</p>
+<p class="sk"><b>Modeling:</b> dimensional modeling, medallion architecture (Bronze/Silver/Gold), conformed and semantic data models</p>
+<p class="sk"><b>BI and tools:</b> Power BI (DAX, PBIP/TMDL, calculation groups, deployment pipelines, DAX Studio), Tableau, Tableau Server, Alteryx, JIRA</p>
 <h2>Experience</h2>
 <p class="co" style="margin-top:0">Abercrombie &amp; Fitch, Remote | October 2024 - Present</p>
 <p class="role">Senior Data Engineer | September 2026 - Present</p>
 <ul>
-<li>Build and operate Azure Databricks and Snowflake pipelines across a medallion architecture, conforming source data in Silver and publishing curated Gold and semantic-layer tables, in SQL and PySpark with Azure Data Factory, shipped through Azure DevOps/GitLab CI/CD.</li>
-<li>Migrated a data science team's customer-product pipeline into a governed production deployment; parity testing caught a country-attribution regression and tens of millions of dollars in non-merchandise demand counted as sales.</li>
-<li>Own the daily customer-data SLA, with a Power BI quality monitor that alerts Teams on failure; fixed a defect re-inserting millions of expired rows nightly.</li>
-<li>Build and deploy four Power BI semantic models as code (PBIP/TMDL) for thousands of users, using incremental refresh, pre-aggregated warehouse tables, and Import vs. DirectQuery design; one redesign cut CPU per page roughly 9x.</li>
-<li>Benchmarked model designs with DAX Studio and VertiPaq, keeping or rejecting each on measured results (40 ms vs. about 13 s).</li>
-<li>Set up an AI-assisted engineering workflow with Claude in Cursor and built Copilot agents over Power BI semantic models for natural-language questions.</li>
+<li>Build and operate Azure Databricks/Snowflake pipelines across a medallion architecture, ingesting source data into Bronze, conforming it in Silver, and publishing curated Gold and semantic-layer tables that feed reporting across the business.</li>
+<li>Develop transformation logic in SQL and PySpark on Delta Lake, with Azure Data Factory orchestration and data landed in ADLS.</li>
+<li>Migrated a data science team's customer-product pipeline from development into a governed production deployment; parity testing caught a country-attribution regression and tens of millions of dollars in non-merchandise demand being counted as sales.</li>
+<li>Built point-in-time customer value tiers for survey analytics, so each NPS response carries the customer's lifetime-value and spend tier as of the day they responded.</li>
+<li>Manage code through Azure DevOps and GitLab with pull-request review in a shared, multi-author repo, validating changes on zero-copy clones of production before CI/CD deployment, with reconciliation and drift checks against source.</li>
+<li>Own the daily SLA for customer data: ensure every customer pipeline completes, transformations land correctly, and business reports show accurate data before stakeholders view them each morning.</li>
+<li>Built a Power BI data quality monitoring report that tracks daily check results and sends automated Microsoft Teams alerts on failure, so stakeholders stay informed and pipelines remain supported.</li>
+<li>Found and fixed a retention-ordering defect that re-inserted millions of expired rows every night, and added automated QC checks logged on each run.</li>
+<li>Build and deploy four Power BI semantic models as code (PBIP/TMDL) through deployment pipelines for thousands of users, using incremental refresh, pre-aggregated warehouse tables, and deliberate Import vs. DirectQuery design to manage capacity compute; one redesign cut CPU per page roughly 9&times; and held fast at hundreds of concurrent users.</li>
+<li>Benchmarked alternative model designs (DirectQuery/composite, query-time logic, many-to-many) with DAX Studio Server Timings and VertiPaq analysis, keeping or rejecting each on measured results, such as a precomputed flag at 40 ms versus about 13 seconds for query-time logic.</li>
+<li>Established an AI-assisted engineering workflow using Claude in Cursor, authoring agent configuration and project context files so the assistant follows team standards across end-to-end delivery, from source ingestion and Databricks transformations through Power BI reporting.</li>
+<li>Developed Microsoft Copilot agents grounded in Power BI semantic models, enabling business users to ask natural-language questions of governed enterprise data.</li>
+<li>Split a long-running aggregate rebuild into staged, transactionally published steps to stay within warehouse runtime limits, with guards that block publishing incomplete data.</li>
 </ul>
 <p class="role">Senior Data Strategist | October 2024 - September 2026</p>
 <ul>
-<li>Architected an enterprise customer data model in Snowflake, with identity resolution across five years of transactions for three brands, running nightly as a 20+ task dependency graph for marketing, decision sciences, and product.</li>
-<li>Built customer lifecycle logic aligned across CRM and product reporting; mentored analysts in SQL, modeling, and BI.</li>
+<li>Architected an enterprise customer data model in Snowflake, with identity resolution across five years of transactions for three brands, running nightly as a dependency graph of 20+ tasks and used by marketing, decision sciences, and product teams for KPIs, campaign analysis, and audience targeting.</li>
+<li>Built customer lifecycle logic (new, retained, reactivated, and churned, at order and customer grain) and aligned the definitions across CRM and customer-product reporting so every model reports the same customer counts.</li>
+<li>Defined documentation and modeling standards for the customer domain, making business logic transferable across teams.</li>
+<li>Mentored analysts in SQL, data modeling, and BI development, raising team data literacy and reducing ad-hoc engineering requests.</li>
 </ul>
-<p class="job">Senior Analytics Engineer</p>
-<p class="meta">Doner Media, Remote | April 2023 - October 2024</p>
+<p class="co">Doner Media, Remote | April 2023 - October 2024</p>
+<p class="role">Senior Analytics Engineer</p>
 <ul>
-<li>Implemented a dbt project with automated tests and documentation, making Git and pull-request review the team standard; refactored SQL and Python ETL, cutting runtimes 30 percent.</li>
+<li>Implemented a dbt project with automated tests and generated documentation, establishing Git version control and pull-request review as the team's transformation standard on SQL Server.</li>
+<li>Refactored SQL and Python ETL pipelines, cutting runtimes by 30%.</li>
+<li>Automated marketing campaign data ingestion from external platforms with Python scripts and open-source tooling, scheduled and versioned in Git, reducing data acquisition costs.</li>
 <li>Built the curated data layer behind client-facing Power BI and Tableau reporting for national brands including UPS and McDonald's.</li>
 </ul>
-<p class="job">Senior Data Analyst</p>
-<p class="meta">GNC, Pittsburgh, PA | September 2021 - April 2023</p>
+<p class="co">GNC, Pittsburgh, PA | September 2021 - April 2023</p>
+<p class="role">Senior Data Analyst</p>
 <ul>
-<li>Built automated pipelines to collect and monitor competitor social, SEO, and retail data; managed and mentored analysts and interns.</li>
-<li>Designed subscription KPIs and data models behind 200 percent subscription growth; fixed inventory-algorithm defects, improving fulfillment 10 percent.</li>
+<li>Built automated pipelines to collect and monitor competitor social, SEO, and retail data.</li>
+<li>Found and fixed defects in inventory algorithms and campaign logic, improving fulfillment by 10% and reducing customer spam.</li>
+<li>Designed subscription KPIs and data models that supported 200% growth in the subscription business.</li>
+<li>Managed and mentored analysts and interns.</li>
 </ul>
-<p class="job">Data Analyst</p>
-<p class="meta">TruFoodMfg, Pittsburgh, PA | November 2017 - September 2021</p>
+<p class="co">TruFoodMfg, Pittsburgh, PA | November 2017 - September 2021</p>
+<p class="role">Data Analyst</p>
 <ul>
-<li>Built and administered Tableau Server reporting and operational KPIs that reduced downtime 25 percent and operating costs 10 percent.</li>
+<li>Built and administered Tableau Server reporting for executives and plant managers, backed by rigorous data quality processes.</li>
+<li>Developed operational KPIs that reduced downtime by 25% and operating costs by 10%.</li>
 </ul>
 <h2>Projects</h2>
-<p class="edu" style="margin-top:0">FeedMe | thefeedmeapp.com | 2026 - Present</p>
+<p class="co" style="margin-top:0">FeedMe | thefeedmeapp.com | 2026 - Present</p>
 <ul>
-<li>Extended open-source Mealie into a production meal-planning app (FastAPI, PostgreSQL, Docker) with an OAuth-secured MCP server for AI assistants and CI-gated deploys with auto-rollback.</li>
+<li>Extended the open-source Mealie recipe platform into a production meal-planning application for family households, built on Python (FastAPI), Vue/Nuxt, and PostgreSQL, self-hosted in Docker behind Cloudflare.</li>
+<li>Built an OAuth-secured MCP server that lets AI assistants such as Claude search recipes, meal plans, and shopping lists, with every AI-proposed change held for human approval in the app.</li>
+<li>Automated dependency updates and deployment: CI-gated auto-merge for low-risk updates, continuous deployment on merge, and automatic rollback on failed deploys.</li>
 </ul>
-<h2>Certifications &amp; Education</h2>
+<h2>Certifications</h2>
 <p class="edu" style="margin-top:0">Databricks Certified Data Engineer Professional</p>
-<p class="edu" style="margin-top:2pt">Certificate in Computer Software Engineering <span style="font-weight:400">| Community College of Allegheny County | 2020 - 2022</span></p>
+<h2>Education</h2>
+<p class="edu" style="margin-top:0">Certificate in Computer Software Engineering <span style="font-weight:400">| Community College of Allegheny County | 2020 - 2022</span></p>
 <p class="edu" style="margin-top:2pt">Bachelor of Science (B.S.) <span style="font-weight:400">| University of Pittsburgh | 2008 - 2012</span></p>
 </body></html>

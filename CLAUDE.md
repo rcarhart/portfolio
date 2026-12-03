@@ -98,7 +98,7 @@ rcarhart.github.io/
 
 ## Regenerating the resume PDF
 
-`resources/docs/Ross_Carhart_Resume.pdf` is printed from `resources/docs/resume-pdf-source.html` (Lato via Google Fonts, US Letter, must stay one page). Edit the HTML, then:
+`resources/docs/Ross_Carhart_Resume.pdf` is printed from `resources/docs/resume-pdf-source.html` (Lato via Google Fonts, US Letter, two pages max — it carries the same bullets as `resume.html`). Edit the HTML, then:
 
 ```bash
 C=$(find ~/.cache/puppeteer/chrome -name chrome -type f | head -1)
@@ -107,4 +107,4 @@ C=$(find ~/.cache/puppeteer/chrome -name chrome -type f | head -1)
   "file://$PWD/resources/docs/resume-pdf-source.html"
 ```
 
-Check the page count (`grep -a /Count` should say 1). Keep `resume.html` in step with it.
+Check the page count (`grep -a /Count` should say 2 or less). Keep it in step with `resume.html`: same jobs and bullets (the PDF uses the Gmail address and omits the consulting line and SDC Nutrition).
