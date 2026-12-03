@@ -2,79 +2,72 @@
 <html><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&display=block" rel="stylesheet">
 <style>
-@page { size: Letter; margin: 0.45in 0.6in 0.4in 0.6in; }
-body { font-family: Lato, sans-serif; font-size: 9.3pt; color: #000; margin: 0; line-height: 1.2; }
+@page { size: Letter; margin: 0.4in 0.5in 0.35in 0.5in; }
+body { font-family: Lato, sans-serif; font-size: 9pt; color: #000; margin: 0; line-height: 1.17; }
 h1 { font-size: 18pt; margin: 0 0 3pt; font-weight: 700; }
 .sub { font-size: 10pt; margin: 0 0 3pt; }
 .contact { font-size: 9.6pt; margin: 0; }
-h2 { font-size: 10.5pt; font-weight: 700; text-transform: uppercase; border-bottom: 1px solid #000; margin: 10pt 0 4pt; padding-bottom: 2pt; }
+h2 { font-size: 10.5pt; font-weight: 700; text-transform: uppercase; border-bottom: 1px solid #000; margin: 8pt 0 3pt; padding-bottom: 1.5pt; }
 p { margin: 0; }
-.co { font-weight: 700; margin-top: 7pt; }
+.co { font-weight: 700; margin-top: 5pt; }
 .role { font-weight: 700; font-style: italic; margin-top: 3pt; }
-.job { font-weight: 700; margin-top: 7pt; }
+.job { font-weight: 700; margin-top: 5pt; }
 .meta { font-style: italic; }
-ul { margin: 2pt 0 2pt 0; padding-left: 0.45in; }
+ul { margin: 1.5pt 0 1.5pt 0; padding-left: 0.3in; }
 li { margin: 0 0 1pt; padding-left: 4pt; }
 .skills b { font-weight: 700; }
 .edu { font-weight: 700; margin-top: 5pt; }
+.sk { margin: 0 0 1pt; }
 </style></head><body>
 <h1>Ross Carhart</h1>
-<p class="sub">Data and Analytics Engineer</p>
+<p class="sub">Senior Data Engineer</p>
 <p class="contact">Pittsburgh, PA | rcarhart2@gmail.com | rosscarhart.com</p>
-
 <h2>Professional Summary</h2>
-<p>Data and Analytics Engineer with expertise in data modeling, business intelligence development, and ETL automation. Proven record of delivering multi-million dollar cost savings, optimizing data pipelines, and leading analytics teams to drive measurable business impact. Skilled at translating complex data into actionable insights across retail, media, and consumer industries using Power BI, Tableau, SQL, Python, and dbt.</p>
-
+<p><b>Databricks Certified Data Engineer Professional</b> with 9+ years in data, building enterprise warehouse pipelines and data models on Databricks, Snowflake, and Azure. Full-stack from ingestion through curated semantic layers in a medallion architecture; advanced SQL, Python, and PySpark; CI/CD in Azure DevOps. Known for clean, documented, testable transformation logic and for mentoring.</p>
+<h2>Technical Skills</h2>
+<p class="sk"><b>Platforms:</b> Databricks (Delta Lake, Unity Catalog), Snowflake (Scripting, tasks, zero-copy cloning), Azure (ADLS, Data Factory), SQL Server</p>
+<p class="sk"><b>Languages &amp; engineering:</b> SQL, Python, PySpark, PowerShell; dbt, Azure DevOps, Git/GitHub/GitLab, CI/CD, data quality testing, performance tuning</p>
+<p class="sk"><b>Modeling &amp; BI:</b> dimensional modeling, medallion architecture, semantic models; Power BI (DAX, PBIP/TMDL), Tableau; <b>AI:</b> Claude (Cursor), Copilot agents, MCP</p>
 <h2>Experience</h2>
 <p class="co" style="margin-top:0">Abercrombie &amp; Fitch, Remote | October 2024 - Present</p>
 <p class="role">Senior Data Engineer | September 2026 - Present</p>
 <ul>
-<li>Design, develop, and maintain customer-facing and internal reporting solutions using Power BI and enterprise data platforms.</li>
-<li>Design, build, and maintain data pipelines to ingest, transform, and load data from source systems to implement staging, analytical, and semantic layer architectures.</li>
-<li>Build and manage curated datasets and semantic data models that support scalable reporting and self-service analytics.</li>
+<li>Build and operate Azure Databricks and Snowflake pipelines across a medallion architecture, conforming source data in Silver and publishing curated Gold and semantic-layer tables, in SQL and PySpark with Azure Data Factory, shipped through Azure DevOps/GitLab CI/CD.</li>
+<li>Migrated a data science team's customer-product pipeline into a governed production deployment; parity testing caught a country-attribution regression and tens of millions of dollars in non-merchandise demand counted as sales.</li>
+<li>Own the daily customer-data SLA, with a Power BI quality monitor that alerts Teams on failure; fixed a defect re-inserting millions of expired rows nightly.</li>
+<li>Build and deploy four Power BI semantic models as code (PBIP/TMDL) for thousands of users, using incremental refresh, pre-aggregated warehouse tables, and Import vs. DirectQuery design; one redesign cut CPU per page roughly 9x.</li>
+<li>Benchmarked model designs with DAX Studio and VertiPaq, keeping or rejecting each on measured results (40 ms vs. about 13 s).</li>
+<li>Set up an AI-assisted engineering workflow with Claude in Cursor and built Copilot agents over Power BI semantic models for natural-language questions.</li>
 </ul>
-<p class="skills"><b>Skills:</b> Snowflake, Databricks, Azure, SQL, Python, Power BI, GitHub, Data Modeling, PowerShell, JIRA</p>
 <p class="role">Senior Data Strategist | October 2024 - September 2026</p>
 <ul>
-<li>Architected a comprehensive customer data model enabling marketing, decision sciences, and product teams to build KPIs, analyze campaigns, and optimize audience targeting.</li>
-<li>Trained and mentored analysts in SQL, BI tools, and data modeling, elevating team efficiency and data literacy.</li>
+<li>Architected an enterprise customer data model in Snowflake, with identity resolution across five years of transactions for three brands, running nightly as a 20+ task dependency graph for marketing, decision sciences, and product.</li>
+<li>Built customer lifecycle logic aligned across CRM and product reporting; mentored analysts in SQL, modeling, and BI.</li>
 </ul>
-
 <p class="job">Senior Analytics Engineer</p>
 <p class="meta">Doner Media, Remote | April 2023 - October 2024</p>
 <ul>
-<li>Implemented a dbt project to streamline data transformation processes, increasing scalability and governance.</li>
-<li>Automated marketing campaign data extraction using open-source platforms, reducing data acquisition costs.</li>
-<li>Delivered client-facing Tableau and Power BI dashboards for UPS, McDonald's, CableOne, and Owens Corning, improving business insights and client satisfaction.</li>
-<li>Optimized pipelines through code refactoring, reducing runtimes by 30 percent.</li>
+<li>Implemented a dbt project with automated tests and documentation, making Git and pull-request review the team standard; refactored SQL and Python ETL, cutting runtimes 30 percent.</li>
+<li>Built the curated data layer behind client-facing Power BI and Tableau reporting for national brands including UPS and McDonald's.</li>
 </ul>
-<p class="skills"><b>Skills:</b> Microsoft SQL Server, DBT, SQL, Alteryx, Power BI, Tableau, Data Warehousing, ETL Pipelines, JIRA</p>
-
 <p class="job">Senior Data Analyst</p>
 <p class="meta">GNC, Pittsburgh, PA | September 2021 - April 2023</p>
 <ul>
-<li>Grew subscription business 200 percent by designing new KPIs to better market and measure subscription customers.</li>
-<li>Automated reporting in Tableau and Power BI, eliminating repetitive ad-hoc requests and saving analyst time.</li>
-<li>Built automated discontinued-product tracking to deplete inventory and reduce out-of-stock notices.</li>
-<li>Detected and fixed bugs in inventory algorithms and marketing campaigns, improving fulfillment by 10 percent and reducing customer spam.</li>
-<li>Designed A/B tests to measure marketing effectiveness and developed pipelines to monitor competitors' social, SEO, and retail data.</li>
-<li>Managed and mentored analysts and interns.</li>
+<li>Built automated pipelines to collect and monitor competitor social, SEO, and retail data; managed and mentored analysts and interns.</li>
+<li>Designed subscription KPIs and data models behind 200 percent subscription growth; fixed inventory-algorithm defects, improving fulfillment 10 percent.</li>
 </ul>
-<p class="skills"><b>Skills:</b> SQL, Tableau, Tableau Server, Analytics</p>
-
 <p class="job">Data Analyst</p>
 <p class="meta">TruFoodMfg, Pittsburgh, PA | November 2017 - September 2021</p>
 <ul>
-<li>Created BI dashboards for executives and plant managers, enabling data-driven decision-making in factory operations.</li>
-<li>Developed and tracked KPIs that reduced downtime by 25 percent and lowered operating costs by 10 percent.</li>
-<li>Managed Tableau Server and ensured robust reporting through rigorous data quality processes.</li>
-<li>Established a Quality Metric for a corporate bonus program, incentivizing employees to prioritize quality.</li>
+<li>Built and administered Tableau Server reporting and operational KPIs that reduced downtime 25 percent and operating costs 10 percent.</li>
 </ul>
-<p class="skills"><b>Skills:</b> Tableau, SQL, Analytics</p>
-
-<h2>Education</h2>
-<p class="edu" style="margin-top:0">Certificate in Computer Software Engineering</p>
-<p class="meta">Community College of Allegheny County | 2020 - 2022</p>
-<p class="edu">Bachelor of Science (B.S.)</p>
-<p class="meta">University of Pittsburgh, Pittsburgh, PA | 2008 - 2012</p>
+<h2>Projects</h2>
+<p class="edu" style="margin-top:0">FeedMe | thefeedmeapp.com | 2026 - Present</p>
+<ul>
+<li>Extended open-source Mealie into a production meal-planning app (FastAPI, PostgreSQL, Docker) with an OAuth-secured MCP server for AI assistants and CI-gated deploys with auto-rollback.</li>
+</ul>
+<h2>Certifications &amp; Education</h2>
+<p class="edu" style="margin-top:0">Databricks Certified Data Engineer Professional</p>
+<p class="edu" style="margin-top:2pt">Certificate in Computer Software Engineering <span style="font-weight:400">| Community College of Allegheny County | 2020 - 2022</span></p>
+<p class="edu" style="margin-top:2pt">Bachelor of Science (B.S.) <span style="font-weight:400">| University of Pittsburgh | 2008 - 2012</span></p>
 </body></html>

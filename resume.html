@@ -300,10 +300,10 @@
         <section class="resume-section summary">
             <h2>Summary</h2>
             <p>
-                Senior Data Engineer with 10+ years of experience in data modeling, BI development, and ETL automation.
-                Proven record of delivering multi-million dollar cost savings, optimizing data pipelines, and leading analytics teams
-                to drive measurable business impact. Skilled at translating complex data into actionable insights across retail,
-                media, and consumer industries — available for consulting engagements at <a href="https://rosscarhart.com">rosscarhart.com</a>.
+                <strong>Databricks Certified Data Engineer Professional</strong> with 10+ years in data, building enterprise warehouse pipelines and data models on Databricks, Snowflake, and Azure.
+                Experienced across the full stack, from ingestion through conformed and curated semantic layers in a medallion architecture. Advanced SQL, Python, and PySpark; CI/CD in Azure DevOps;
+                dimensional modeling and data quality testing. Known for clean, documented, testable transformation logic and for mentoring engineers and analysts &mdash;
+                available for consulting engagements at <a href="https://rosscarhart.com">rosscarhart.com</a>.
             </p>
         </section>
 
@@ -319,9 +319,19 @@
                 </div>
                 <div class="company">Abercrombie &amp; Fitch &bull; Remote</div>
                 <ul>
-                    <li>Design, develop, and maintain customer-facing and internal reporting solutions using Power BI and enterprise data platforms.</li>
-                    <li>Design, build, and maintain data pipelines to ingest, transform, and load data from source systems to implement staging, analytical, and semantic layer architectures.</li>
-                    <li>Build and manage curated datasets and semantic data models that support scalable reporting and self-service analytics.</li>
+                    <li>Build and operate Azure Databricks and Snowflake pipelines across a medallion architecture, ingesting source data into Bronze, conforming it in Silver, and publishing curated Gold and semantic-layer tables that feed reporting across the business.</li>
+                    <li>Develop transformation logic in SQL and PySpark on Delta Lake, with Azure Data Factory orchestration and data landed in ADLS.</li>
+                    <li>Migrated a data science team's customer-product pipeline from development into a governed production deployment; parity testing caught a country-attribution regression and tens of millions of dollars in non-merchandise demand being counted as sales.</li>
+                    <li>Built point-in-time customer value tiers for survey analytics, so each NPS response carries the customer's lifetime-value and spend tier as of the day they responded.</li>
+                    <li>Manage code through Azure DevOps and GitLab with pull-request review in a shared, multi-author repo, validating changes on zero-copy clones of production before CI/CD deployment, with reconciliation and drift checks against source.</li>
+                    <li>Own the daily SLA for customer data: ensure every customer pipeline completes, transformations land correctly, and business reports show accurate data before stakeholders view them each morning.</li>
+                    <li>Built a Power BI data quality monitoring report that tracks daily check results and sends automated Microsoft Teams alerts on failure, so stakeholders stay informed and pipelines remain supported.</li>
+                    <li>Found and fixed a retention-ordering defect that re-inserted millions of expired rows every night, and added automated QC checks logged on each run.</li>
+                    <li>Build and deploy four Power BI semantic models as code (PBIP/TMDL) through deployment pipelines for thousands of users, using incremental refresh, pre-aggregated warehouse tables, and deliberate Import vs. DirectQuery design to manage capacity compute; one redesign cut CPU per page roughly 9&times; and held fast at hundreds of concurrent users.</li>
+                    <li>Benchmarked alternative model designs (DirectQuery/composite, query-time logic, many-to-many) with DAX Studio Server Timings and VertiPaq analysis, keeping or rejecting each on measured results, such as a precomputed flag at 40 ms versus about 13 seconds for query-time logic.</li>
+                    <li>Established an AI-assisted engineering workflow using Claude in Cursor, authoring agent configuration and project context files so the assistant follows team standards across end-to-end delivery, from source ingestion and Databricks transformations through Power BI reporting.</li>
+                    <li>Developed Microsoft Copilot agents grounded in Power BI semantic models, enabling business users to ask natural-language questions of governed enterprise data.</li>
+                    <li>Split a long-running aggregate rebuild into staged, transactionally published steps to stay within warehouse runtime limits, with guards that block publishing incomplete data.</li>
                 </ul>
             </div>
 
@@ -332,8 +342,10 @@
                 </div>
                 <div class="company">Abercrombie &amp; Fitch &bull; Remote</div>
                 <ul>
-                    <li>Architected a comprehensive customer data model enabling marketing, decision sciences, and product teams to build KPIs, analyze campaigns, and optimize audience targeting.</li>
-                    <li>Trained and mentored analysts in SQL, BI tools, and data modeling, elevating team efficiency and data literacy.</li>
+                    <li>Architected an enterprise customer data model in Snowflake, with identity resolution across five years of transactions for three brands, running nightly as a dependency graph of 20+ tasks and used by marketing, decision sciences, and product teams for KPIs, campaign analysis, and audience targeting.</li>
+                    <li>Built customer lifecycle logic (new, retained, reactivated, and churned, at order and customer grain) and aligned the definitions across CRM and customer-product reporting so every model reports the same customer counts.</li>
+                    <li>Defined documentation and modeling standards for the customer domain, making business logic transferable across teams.</li>
+                    <li>Mentored analysts in SQL, data modeling, and BI development, raising team data literacy and reducing ad-hoc engineering requests.</li>
                 </ul>
             </div>
 
@@ -345,10 +357,10 @@
                 </div>
                 <div class="company">Doner Media &bull; Remote</div>
                 <ul>
-                    <li>Implemented a dbt project to streamline data transformation processes, increasing scalability and governance.</li>
-                    <li>Automated marketing campaign data extraction using open-source platforms, reducing data acquisition costs.</li>
-                    <li>Delivered client-facing Tableau and Power BI dashboards for UPS, McDonald's, CableOne, and Owens Corning, improving business insights and client satisfaction.</li>
-                    <li>Optimized pipelines through code refactoring, reducing runtimes by 30%.</li>
+                    <li>Implemented a dbt project with automated tests and generated documentation, establishing Git version control and pull-request review as the team's transformation standard on SQL Server.</li>
+                    <li>Refactored SQL and Python ETL pipelines, cutting runtimes by 30%.</li>
+                    <li>Automated marketing campaign data ingestion from external platforms with Python scripts and open-source tooling, scheduled and versioned in Git, reducing data acquisition costs.</li>
+                    <li>Built the curated data layer behind client-facing Power BI and Tableau reporting for national brands including UPS and McDonald's.</li>
                 </ul>
             </div>
 
@@ -360,11 +372,9 @@
                 </div>
                 <div class="company">GNC &bull; Pittsburgh, PA</div>
                 <ul>
-                    <li>Grew subscription business 200% by designing new KPIs to better market and measure subscription customers.</li>
-                    <li>Automated reporting in Tableau and Power BI, eliminating repetitive ad-hoc requests and saving analyst time.</li>
-                    <li>Built automated discontinued-product tracking to deplete inventory and reduce out-of-stock notices.</li>
-                    <li>Detected and fixed bugs in inventory algorithms and marketing campaigns, improving fulfillment by 10% and reducing customer spam.</li>
-                    <li>Designed A/B tests to measure marketing effectiveness and developed pipelines to monitor competitors' social, SEO, and retail data.</li>
+                    <li>Built automated pipelines to collect and monitor competitor social, SEO, and retail data.</li>
+                    <li>Found and fixed defects in inventory algorithms and campaign logic, improving fulfillment by 10% and reducing customer spam.</li>
+                    <li>Designed subscription KPIs and data models that supported 200% growth in the subscription business.</li>
                     <li>Managed and mentored analysts and interns.</li>
                 </ul>
             </div>
@@ -377,10 +387,8 @@
                 </div>
                 <div class="company">TruFoodMfg &bull; Pittsburgh, PA</div>
                 <ul>
-                    <li>Created BI dashboards for executives and plant managers, enabling data-driven decision-making in factory operations.</li>
-                    <li>Developed and tracked KPIs that reduced downtime by 25% and lowered operating costs by 10%.</li>
-                    <li>Managed Tableau Server and ensured robust reporting through rigorous data quality processes.</li>
-                    <li>Established a Quality Metric for a corporate bonus program, incentivizing employees to prioritize quality.</li>
+                    <li>Built and administered Tableau Server reporting for executives and plant managers, backed by rigorous data quality processes.</li>
+                    <li>Developed operational KPIs that reduced downtime by 25% and operating costs by 10%.</li>
                 </ul>
             </div>
 
@@ -402,16 +410,16 @@
             <div class="skills-grid">
 
                 <div class="skills-category">
-                    <h3>Data &amp; Cloud</h3>
+                    <h3>Platforms</h3>
                     <div class="skill-tags">
-                        <span class="skill-tag">Snowflake</span>
                         <span class="skill-tag">Databricks</span>
+                        <span class="skill-tag">Delta Lake</span>
+                        <span class="skill-tag">Unity Catalog</span>
+                        <span class="skill-tag">Snowflake</span>
+                        <span class="skill-tag">Azure Data Factory</span>
+                        <span class="skill-tag">ADLS</span>
+                        <span class="skill-tag">SQL Server</span>
                         <span class="skill-tag">Postgres</span>
-                        <span class="skill-tag">Microsoft SQL Server</span>
-                        <span class="skill-tag">Azure</span>
-                        <span class="skill-tag">dbt</span>
-                        <span class="skill-tag">Spark</span>
-                        <span class="skill-tag">Kafka</span>
                     </div>
                 </div>
 
@@ -420,43 +428,83 @@
                     <div class="skill-tags">
                         <span class="skill-tag">SQL</span>
                         <span class="skill-tag">Python</span>
+                        <span class="skill-tag">PySpark</span>
+                        <span class="skill-tag">PowerShell</span>
                         <span class="skill-tag">Bash</span>
-                        <span class="skill-tag">Git</span>
                     </div>
                 </div>
 
                 <div class="skills-category">
-                    <h3>BI &amp; Analytics</h3>
+                    <h3>Engineering</h3>
                     <div class="skill-tags">
-                        <span class="skill-tag">Power BI</span>
+                        <span class="skill-tag">dbt</span>
+                        <span class="skill-tag">Azure DevOps</span>
+                        <span class="skill-tag">Git / GitHub / GitLab</span>
+                        <span class="skill-tag">CI/CD</span>
+                        <span class="skill-tag">Data Quality Testing</span>
+                        <span class="skill-tag">Performance Tuning</span>
+                        <span class="skill-tag">Docker</span>
+                    </div>
+                </div>
+
+                <div class="skills-category">
+                    <h3>Modeling</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Dimensional Modeling</span>
+                        <span class="skill-tag">Medallion Architecture</span>
+                        <span class="skill-tag">Semantic Models</span>
+                        <span class="skill-tag">Data Warehousing</span>
+                    </div>
+                </div>
+
+                <div class="skills-category">
+                    <h3>BI &amp; Tools</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Power BI (DAX, PBIP/TMDL)</span>
+                        <span class="skill-tag">DAX Studio</span>
                         <span class="skill-tag">Tableau</span>
                         <span class="skill-tag">Alteryx</span>
-                        <span class="skill-tag">Excel</span>
-                    </div>
-                </div>
-
-                <div class="skills-category">
-                    <h3>Tools &amp; DevOps</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">GitHub</span>
-                        <span class="skill-tag">Docker</span>
-                        <span class="skill-tag">PowerShell</span>
                         <span class="skill-tag">JIRA</span>
                     </div>
                 </div>
 
                 <div class="skills-category">
-                    <h3>Expertise</h3>
+                    <h3>AI Tooling</h3>
                     <div class="skill-tags">
-                        <span class="skill-tag">Data Modeling</span>
-                        <span class="skill-tag">Data Warehousing</span>
-                        <span class="skill-tag">ETL Pipelines</span>
-                        <span class="skill-tag">Data Visualization</span>
-                        <span class="skill-tag">Analytics</span>
-                        <span class="skill-tag">Data Strategy</span>
+                        <span class="skill-tag">Claude (Cursor)</span>
+                        <span class="skill-tag">Agent Configuration</span>
+                        <span class="skill-tag">Microsoft Copilot Agents</span>
+                        <span class="skill-tag">MCP</span>
                     </div>
                 </div>
 
+            </div>
+        </section>
+
+        <!-- ==================== PROJECTS ==================== -->
+        <section class="resume-section">
+            <h2>Projects</h2>
+            <div class="entry">
+                <div class="entry-header">
+                    <span class="role">FeedMe &mdash; <a href="https://thefeedmeapp.com" target="_blank">thefeedmeapp.com</a></span>
+                    <span class="dates">2026 &ndash; Present</span>
+                </div>
+                <ul>
+                    <li>Extended the open-source Mealie recipe platform into a production meal-planning application for family households, built on Python (FastAPI), Vue/Nuxt, and PostgreSQL, self-hosted in Docker behind Cloudflare.</li>
+                    <li>Built an OAuth-secured MCP server that lets AI assistants such as Claude search recipes, meal plans, and shopping lists, with every AI-proposed change held for human approval in the app.</li>
+                    <li>Automated dependency updates and deployment: CI-gated auto-merge for low-risk updates, continuous deployment on merge, and automatic rollback on failed deploys.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ==================== CERTIFICATIONS ==================== -->
+        <section class="resume-section">
+            <h2>Certifications</h2>
+            <div class="entry">
+                <div class="entry-header">
+                    <span class="role">Databricks Certified Data Engineer Professional</span>
+                </div>
+                <div class="company">Databricks</div>
             </div>
         </section>
 
